@@ -22,13 +22,61 @@
 --font-Inconsolata: 'Inconsolata', sans-serif;
 --font-Mervenpro: 'Marven+Pro', sans-serif;
 
---title-lg: 900 56px/120% bold var(--font-Asap);
---title-md: 900 24px/120% bold var(--font-Asap);
---title-sm: 900 16px/120% bold var(--font-Asap);
+--title-lg: normal 900 56px/120% var(--font-Asap);
+--title-md: normal 900 24px/120% var(--font-Asap);
+--title-sm: normal 900 16px/120% var(--font-Asap);
 
---subtitle: 900 20px/120% regular var(--font-Inconsolata);
+--subtitle: normal 900 20px/120% var(--font-Inconsolata);
 
---text-md: 900 16px/140% regular var(--Marvenpro);
---text-sm: 900 14px/140% regular var(--Marvenpro);
+--text-md: normal 900 16px/140% var(--Marvenpro);
+--text-sm: normal 900 14px/140% var(--Marvenpro);
 }
+
+
+
+body{
+  background-color: var(--gray400-color);
+  min-height: 100vh;
+  margin: 70px
+}
+
+.container1{
+  background-image: url("../Assets/Background_Intro.png");
+  display: block;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  width: 100%;
+  padding-top: 40px;
+  
+}
+
+.info{
+  margin: 120px 163px 183px 163px;
+  margin-top: 120px;
+}
+
+.content-tag{
+  color: var(--gray200-color);
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+ 
+}
+
+img{
+  max-width: 100%;
+  
+}
+
+
+p{
+  font: var(--text-sm);
+}
+
+h1{
+  font: var(--title-lg);
+}
+
 

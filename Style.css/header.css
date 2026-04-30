@@ -1,0 +1,125 @@
+.header{
+  margin: 0 auto 90px; /* Define as margens externas > 0 é para cima, auto é para as laterais (o navegador calcula espaços iguais e centraliza o bloco). E 90px embaixo, seprando a próxima seção */
+  max-width: 800px; /* Define uma largura máxima,  limite para o texto não ficar gigante */
+  display: flex; /*utilizado para criar um layout flexível, permitindo que os itens dentro do contêiner sejam organizados de maneira eficiente e responsiva. */
+  flex-direction: column; /* Por padrão, o flex alinha os itens lado a lado... o Column, determina que fiquem abaxio um do outro" */
+  align-items: center; /*Centraliza os itens no eixo principal (vertical) */
+  justify-content: center; /*Centraliza os itens no eixo principal (horizontal) */
+  text-align: center; /* Garante que os textos fiquem no meio - centraliza os textos dentro das caixas */
+
+  & .hello{ /*O & significa que estamos referenciando um seletor que está dentro da tag pai */
+    font: var(--subtitle);
+    color: var(--gray200-color);
+  }
+
+   & h1{
+    font: var(--title-lg);
+    color: var(--gray100-color);
+  }
+
+  & p{
+    font: var(--text-sm);
+    color: var(--gray300-color);
+  }
+}
+
+
+.avatar{
+  position: relative; /*Transforma a div em uma "âncora". O ícone verde só consegue ficar no lugar certo porque esta div diz onde os limites começam.*/
+  display: inline-block; /*Faz com que a DIV tenha o tamanho exato da imagem*/
+  line-height: 0; /*Imagens constuma ter letras invisíveis e essa ação, exclui essa possibilidade*/
+  margin-bottom: 20px; /*Empurra o conteúdo para baixo*/
+}
+
+.avatar .logo{
+  display: block;
+  width: 160px; /*Define um tamanho fixo e quadrado*/
+  height: 160px; /*Define um tamanho fixo e quadrado*/
+  object-fit: cover; /*Garante que a imagem preencha completamente a caixa, mesmo que isso signifique cortar partes da imagem. */
+  border-radius: 50%; /*Transforma os cantos das bordas. */
+  border: 4px solid var(--red-color);
+ 
+}
+
+.avatar span{
+  position: absolute; /*Faz com que o elemnto comece a "flutuar" dentro da imagem principal*/
+  bottom: 8px; /*Posicionamento em relação a tag pai*/
+  right: 8px; /*Posicionamento em relação a tag pai*/
+  z-index: 10; /*Faz com que o ícone sobreponha a imagem e fique por cima dela*/
+  margin-bottom: -10px; /*Também ajuda a posicionar o ícone de forma a sobrepor a borda*/
+  margin-right: -10px; /*Também ajuda a posicionar o ícone de forma a sobrepor a borda*/
+}
+
+
+.avatar .vector{
+  width: 45px; 
+  height: auto;
+  display: block;
+
+}
+
+
+.text-geral{
+  display: block; /*faz com que a DIV ocupe a largura disponível*/
+  text-align: center; /*centralização interna*/
+  
+}
+ 
+
+.text-1{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-bottom: 20px;
+}
+
+strong{
+  color: var(--red-color);
+}
+
+
+.tag{
+  display: flex;
+  background-color: var(--gray500-color);
+  border-radius: 50px;
+  padding: 0px 20px; /*espaçamento intero que garente que o texto na grude nas boras*/
+  margin: 0 auto;
+
+  width: fit-content; /*Faz a caixa crescer de acordo com os itens dentro*/
+  height: 50px;
+  gap: 10px;
+  font: var(--text-md);
+  align-items: center;
+
+  
+}
+
+.card{
+  display: flex;
+  background-color: var(--gray400-color);
+  border-radius: 50px;
+
+  align-items: center;
+  justify-content: center;
+  padding: 0px 20px;
+  height: 34px;
+  
+}
+
+.tag img{
+  width: 24px;
+  height: 24px;
+}
+
+.seta{
+  display: flex;
+  justify-content: center;
+  margin-top: 64px;
+  width: 100%;
+
+  & img{
+    width: 32px;
+    height: auto;
+    
+  }
+}
