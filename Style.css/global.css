@@ -53,7 +53,7 @@ body{
 }
 
 .info{
-  margin: 120px 163px 183px 163px;
+  margin: 120px 163px 123px 163px;
   margin-top: 120px;
 }
 
@@ -71,6 +71,10 @@ img{
 }
 
 
+figure img{
+  border-radius: 8px;
+}
+
 p{
   font: var(--text-sm);
 }
@@ -80,3 +84,14 @@ h1{
 }
 
 
+.grid{
+  display: grid;
+}
+
+.grid-flow-column{
+  grid-flow-column;
+}
+
+.background-color{
+  background-color: var(--gray500-color);
+}

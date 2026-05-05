@@ -1,0 +1,64 @@
+.projects{
+display: grid;
+gap: 2rem;
+grid-template-columns: repeat(3, 1fr);
+
+grid-template-areas:
+"intro intro intro"
+"card1 card2 card3"
+"card4 card5 card6";
+
+background-color: var(--gray500-color);
+
+padding: 0px 120px 144px;
+}
+
+.intro{
+  grid-area: intro;
+  text-align: center;
+}
+
+header h2{
+  font: var(--subtitle);
+  color: var(--red);
+}
+
+
+figure{
+  background-color: var(--gray400-color);
+  border-radius: 12px;
+  margin: 163px 100px 200px, 500px;
+  padding: 12px 12px;
+  
+}
+
+main span{
+  font: var(--title-sm);
+  color: var(--gray100-color);
+  padding-top: 20px;
+}
+
+main strong{
+  font: var(--subtitle);
+
+}
+
+main p{
+  font: var(--title-md);
+  color: var(--gray100-color);
+}
+
+main h2{
+  font: var(--text-sm);
+  color: var(--gray200-color);
+  padding: 8px 0px 12px;
+  
+}
+
+main header{
+  padding-bottom: 56px;
+}
+
+main figcaption{
+  padding-top: 20px;
+}
