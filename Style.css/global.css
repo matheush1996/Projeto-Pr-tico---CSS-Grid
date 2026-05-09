@@ -12,7 +12,8 @@
 --yellow-color: #EABD5F;
 
 --gray100-color: #E2E4E9;
---gray200-color: #C0C4CE;
+--gray200-color: #c0c4ce;
+--gray200--color: rgba(192, 196, 206, 0.1);
 --gray300-color: #878EA1;
 --gray400-color: #292C34;
 --gray500-color: #16181D;

@@ -1,0 +1,92 @@
+footer{
+background-image: url("../Assets/Background_Contacts.png");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+
+}
+
+.social-buttons{
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center; 
+  padding: 40px 0;
+  /*padding: 50px 483px 252px;*/
+
+}
+
+.intro-redes{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 128px;
+  padding-bottom: 48px;
+  gap: 8px;
+}
+
+.contato{
+  color: var(--purple-color);
+  font: var(--subtitle);
+  text-align: center;
+}
+
+.trabalho{
+  color: var(--gray100-color);
+  font: var(--title-md);
+  text-align: center;
+}
+
+.redessociais{
+  color: var(--gray200-color);
+  font: var(--text-md);
+  text-align: center;
+ 
+}
+
+.social-item{
+  display: flex;
+  align-items: center;
+  background-color: var(--gray200--color);
+  border-radius: 8px;
+  width: 400px;
+  height: 64px;
+  padding: 0 20px;
+  box-sizing: border-box;
+ 
+ 
+    /* justify-content: center;
+    text-align: center;*/
+
+    /*padding: 20px 252px 20px 20px;*/
+
+
+  span{
+    padding-left: 20px;
+  }
+
+  p{
+    flex-grow: 1;
+    text-align: left;
+    margin: 0;
+    padding-left: 12px;
+    font: var(--text-sm);
+    color: var(--gray200-color);
+    
+    
+  }
+
+
+}
+
+.logos{
+  width: 24px;
+  height: 24px;
+}
+
+.social-item span img{
+
+  width: 20px;
+  height: 20px;
+}
+
