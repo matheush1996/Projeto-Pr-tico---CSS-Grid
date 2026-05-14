@@ -42,7 +42,7 @@ body{
 }
 
 .container1{
-  background-image: url("../Assets/Background_Intro.png");
+  background-image: url("../assets/Background_Intro.png");
   display: block;
   background-size: cover;
   background-position: center;
